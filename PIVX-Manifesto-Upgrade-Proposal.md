@@ -11,11 +11,11 @@ Any code serving a primary function in the PIVX community is to adhere to open s
 * Privacy is non-negotiable, and a basic human right.
 * Privacy ALLOWS the freedom to share what you wish with EVERYONE, but also the freedom to RESTRICT who sees your information.
 * Freedom is fundamental to man's long term successful existence.
-* Technology is advancing, governance and consensus must also.
+* Technology is advancing, social dynamic and consensus must also.
 * We believe this is each person’s choice. Decentralized consensus and funding models will be used to further objectives and fund development.
 * The right to assemble implies the right to assemble into decentralized structures. Therefore, the concept of a DAO, or Decentralized Autonomous Organization is implied valid by the right to assemble.
-* PIVX does not use classical models of voting for its decentralized consensus models, but more systems-theoretically sound, decentralized intelligence architecture such as network feedback.
-* As algorithmics recognizable in nature, clearly pre-existing man kind, PIVX claims right to use natural intelligence algorithmic as consensus building blocks such as nichescape models, network feedback, the genetic algorithm, archetype recognition circuitry, fundamentals of optimization theory visible in natural systems, fractal distribution and flow models, conservation laws, Euler's identity, and lightning-bolt type thresholding without IP rights conflict with earlier organizations. 
+* PIVX does not use classical models of voting for its decentralized consensus models, but more natural, and systems-theoretically sound, decentralized intelligence architecture such as network feedback and archetype recognition circuitry.
+* As algorithmics recognizable in nature, clearly pre-existing man kind, PIVX claims right to use natural intelligence algorithmic as consensus building blocks such as but not restricted to: nichescape models, network feedback, the genetic algorithm, archetype recognition circuitry, fundamentals of optimization theory visible in natural systems, fractal distribution and flow models, conservation laws, Euler's identity and complex numbers, stigmergic algorithmic, and lightning-bolt type thresholding without IP rights conflict with earlier organizations. 
 
 Join us WHEN you like, WHY you like, and, for AS LONG as you like.
 
