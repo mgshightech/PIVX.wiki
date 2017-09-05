@@ -16,6 +16,7 @@ Any code serving a primary function in the PIVX community is to adhere to open s
 * The right to assemble is non-negotiable, and a basic human right.   
 * The right to assemble implies the right to assemble into decentralized structures. Therefore, the concept of a DAO, or Decentralized Autonomous Organization is implied valid by the right to assemble.
 * Currency/Economy by, of, and for the people is a crucial component of social health. 
+* Because of the inherent weaknesses of representing reality with symbols such as cryptocurrency, it will be one of the primary endeavors of the PIVX team(s) to bolt the numbers of the system to reality such that value is genuinely represented. 
 
 
 Join us WHEN you like, WHY you like, and, for AS LONG as you like.
