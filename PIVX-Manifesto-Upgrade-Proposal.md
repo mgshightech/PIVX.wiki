@@ -20,6 +20,7 @@ Any code serving a primary function in the PIVX community is to adhere to open s
 * The PIVX community is of the attitude that the investments of individuals need to be protected, therefore, system upgrade is preferable to creation of new systems. This is the primary purpose of the consensus models that are built into the system. PIVX is committed to the retention of investment values through whatever means are appropriate. 
 * PIVX strives to create an atmosphere of friendliness and public welcome. PIVX is a public endeavor.
 * PIVX believes in privacy, not damaging, criminal acts. It is the attitude of PIVX that the best answer to degradation of human behavior towards abuse is in the promotion of healthy economy and healthy mind-set, and that no other strategy ever really worked. PIVX asserts that the common good is a common interest. PIVX is dedicated to the elevation of man kind to the point where misbehaviors and abuse are generally understood as simply undesirable, unnecessary, and uninteresting, and that building society is better than punishing it, solving problems better than redistributing them. Therefore, PIVX is dedicated to the best use of knowledge and technology for solving the problems of Man Kind.  
+* While the PIVX community is primarily about transactions and economy, the community stands ready and desirous to interact with other organizations and strategies to bring about an advancement in the social outlook. 
 
 
 Join us WHEN you like, WHY you like, and, for AS LONG as you like.
