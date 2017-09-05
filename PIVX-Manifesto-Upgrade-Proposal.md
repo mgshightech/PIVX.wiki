@@ -15,6 +15,7 @@ Any code serving a primary function in the PIVX community is to adhere to open s
 * We believe this is each person’s choice. Decentralized consensus and funding models will be used to further objectives and fund development.
 * The right to assemble is non-negotiable, and a basic human right.   
 * The right to assemble implies the right to assemble into decentralized structures. Therefore, the concept of a DAO, or Decentralized Autonomous Organization is implied valid by the right to assemble.
+* Currency/Economy by, of, and for the people is a crucial component of social health. 
 
 
 Join us WHEN you like, WHY you like, and, for AS LONG as you like.
