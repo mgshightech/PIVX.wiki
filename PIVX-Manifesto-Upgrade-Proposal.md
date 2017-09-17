@@ -11,7 +11,7 @@ Any code serving a primary function in the PIVX community is to adhere to open s
 * Privacy is non-negotiable, and a basic human right.
 * Privacy ALLOWS the freedom to share what you wish with EVERYONE, but also the freedom to RESTRICT who sees your information.
 * Freedom is fundamental to man's long term successful existence.
-* Decentralization is a value that PIVX will not compromise.
+* Decentralization is a value that PIVX will not sacrifice.
 * Technology is advancing, as should social dynamics and consensus models.
 * We believe each individual should have the choice to employ both decentralized consensus and funding models to further objectives and fund development.
 * The right to assemble is non-negotiable and a basic human right, and implies the right to assemble into decentralized structures. Therefore, the concept of a DAO, or Decentralized Autonomous Organization, is implied valid by the right to assemble.
