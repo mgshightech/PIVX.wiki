@@ -52,6 +52,8 @@ PIVX is a third generation of crypto-currency with substantial enhancements over
 * PIVX is a strong and developed community or assembly of individuals with advanced ideals and goals.
 
 
+## Future PIVX
+
 In order to more completely describe a PIVX vision of the future, we need to shed brighter light on the nature of, issues with, and probable futures of crypto-currency.  
 
 A transaction model is valueless, except as a foundation for social well being
