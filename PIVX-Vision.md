@@ -5,10 +5,10 @@
 Cryptocurrencies as we know them, received their impetus from a long history of problematics with monopoly on currency, and contrary to the common name, are not necessarily classified as currencies. It is said that when there is a monopoly, people have to pay the monopoly price. In the case of currency, the monopoly price makes its self manifest in the form of many undesirable features of typical government or bank monopolized currencies. We will list some of these undesirable features. 
 
 * Government, or bank monopolized currencies have had drastic problems with inflation and manipulation and control by government and by the organizations that operate the currency systems. 
-* While people are expected to back the value of such currencies, the people are not even allowed to see the inner workings of those currencies. Bills like "Audit the Fed" will clearly never pass, as it is in the self interest of elites to keep their behaviors regarding money hidden, while they spy on the activities of the people, most especially their monetary interactions. 
-* Fiat currency tends to be interconnected with war profiteering. So long as an empire holds influence over nations holding strategic resources, notably oil, through tactics such as militarism, debt, and political subversion, it may insist those nations trade their resources internationally for nothing but the imperial fiat. This way, nations in need of strategic resources are required to trade their real goods and wealth for fiat which the empire alone has the exorbitant privilege of minting. This System of debt and destruction naturally grows ever larger while the social leverage of people grows ever smaller. 
-* Our monopolistic banking sytems repeatedly result in scams and errors of giant proportions such as the 2008 housing bubble or the 2017 Equifax 149 million account data robbery. Realistically, given enough hackers or enough external government funding, that could be enough information to destroy a nations online commerce. Organizations such as Equifax and various other financial institutions are third parties that are not required for economic activity. Use of positive currency, temporary escrow accounts and advanced, cryptographic, anonymous, self-owned identity models obviates trusted third parties of this kind and eliminates the threats that they represent. Using advanced cryptographic methods, the requirement for trust can be nearly eliminated. 
-* One of the most unpleasant features of common fiat currencies is the high cost of interest for currency which is inherently or extant in the form of debt. Most fiat currencies as of yet are not properly money, but actually anti-money. In many cases, the overhead cost of a loan in interest is substantially larger than the principal of the loan. To earn that interest, the banking systems produce actually nothing at all other than accounting and legal functions and threats to the borrowers should they fail to pay. This system of credit asserts that accounting and threatening are, absurdly, more valuable than the production of real capital. The inherent negativity of these systems saps the strength of the economy and creates giant quantities of desperation which are a huge component of social failure. In other words, these systems are essentially predatory. Being predatory, they relate to the radical rises and falls of predator/prey dynamics.   
+* While people are expected to back the value of such currencies, the people are not even allowed to see the inner workings of those currencies. Bills like "Audit the Fed" will clearly never pass, as it is in the self interest of elites to keep their behaviors regarding money hidden, while they spy on the activities of the public, most especially their monetary interactions. 
+* Fiat currency tends to be interconnected with war profiteering. Governments borrow massive amounts of fiat into existence so that individuals who don't necessarily understand why can be paid to slaughter each other while the elite classes then do their best to leave the people with the post-war debts. Systems of debt and destruction grow ever larger while the social leverage of people grows ever smaller. 
+* Our monopolistic banking systems repeatedly result in scams and errors of giant proportions such as the 2008 housing bubble or the 2017 Equifax 149 million account data robbery. Realistically, given enough hackers or enough external government funding, that could be enough information to destroy a nations online commerce. Organizations such as Equifax and various other financial institutions are third parties that are not required for economic activity. Use of positive currency, temporary escrow accounts and advanced, cryptographic, anonymous, self-owned identity models obviates trusted third parties of this kind and eliminates the threats that they represent. Using advanced cryptographic methods, the requirement for trust can be nearly eliminated. 
+* One of the most unpleasant features of common fiat currencies is the high cost in interest for currency which is inherently negative, or existent in the form of a debt, or promise to pay. These currencies that we have been using are not actually money, but anti-money. In many cases, the overhead cost of a loan in interest is substantially larger than the principal of the loan. To earn that interest, the banking systems produce actually nothing at all other than accounting and legal functions and threats to the borrowers should they fail to pay. The system of credit seems to assert that accounting and threatening are more valuable than creating. This is an assertion that we believe no segment of the public should agree with. The inherent negativity of these systems saps the strength of the economy and creates giant quantities of desperation which are a huge component of social failure. In other words, these systems are essentially predatory. Being predatory, they relate to the radical rises and falls of predator/prey dynamics.   
 * Fiat currencies are used to enable and justify giant national debts that seem to have no substance to them other than the idea that a body politic just owes anti-money to whomever is running the accounting system. Bankers wield gigantic leverage based upon the credit worthiness of large numbers of individuals who front the means of credit, but not the leverage. Fiat derived from individual loans is credit, signed into existence by creditworthy individuals, who then must pay bankers for the right to use their own good credit.  
 
 
@@ -24,6 +24,7 @@ Bitcoin was the original exchange model proposed for this purpose. Bitcoin was a
 * Bitcoin gave control of the exchange medium back to the public, and allowed individuals to process transactions without the use of trusted middlemen on their own computers or cell phones.
 * Bitcoin allowed the use of simple contracts.
 * Bitcoin transactions are uni-directional, favoring the receiving end of a transaction. When needed however, protection for the sending end of the transaction is available using multi-signature escrow accounts. This technology further diminishes the need for trusted middlemen. 
+* Bitcoin automatically creates anonymous, cryptographic identities of a fashion, useful for including a large fraction of the worlds men and women into banking and transactions, who do not have adequate documentation or proof of wealth for public identity and common banking models. 
 * Bitcoin, despite a series of hiccups in ancillary functions, became the center, and backbone of a considerable scale of publicly owned and operated economic system. Bitcoin made history that the world will not forget any time soon. 
 
 
@@ -35,6 +36,7 @@ As is well known, the original publicly operated cryptocurrency was Bitcoin. We 
 * Bitcoin is not fully private. The data held in the block chain added to additional internet data can potentially be used to track down its users for whatever reasons. 
 * Bitcoin does not provide instant or near-instant transaction verification.
 * Bitcoin expends or wastes large quantities of energy and hardware in its proof of work requirement. This expenditure dilutes the value of the exchange unit.  
+
 * Proof of work also rewards individuals who in a fashion wish to exploit the platform rather than rewarding those loyal to the platform. 
 * Proof of work has also shown strong tendencies towards centralization in the platform.
 * Bitcoin is limited in concept to relatively simple transactions and contracts only. 
@@ -45,17 +47,53 @@ In response to these limitations, the crypto-currency community developed a huge
 PIVX is a third generation of crypto-currency with substantial enhancements over not only Bitcoin, but also its second generation predecessor DASH. 
 
 
-* PIVX is a result of substantial additional technical effort, and is the first highly private crypto-currency using proof of stake rather than proof of work so as to raise the bar on decentralization and minimize unnecessary loss of wealth to power companies and hardware vendors. 
+* PIVX is a result of substantial additional technical effort, and is the first highly private crypto-currency using proof of stake rather than proof of work so as to raise the bar on decentralization and minimize unnecessary loss of wealth to power companies and hardware vendors.
+* Proof of stake also speeds the network by making blocks easier to produce verifiably. PIVX block timing is roughly 60 seconds as opposed to 10 minutes for Bitcoin and 150 seconds for DASH. Less expensive proof of stake also results in reduced transaction costs. 
 * PIVX offers coin mixing for privacy. This technology is however in development to be replaced with zero knowledge proofs for the same purpose. 
 * PIVX wields a consensus model adequate to make navigating the future successful and relatively frictionless. That consensus model is currently under further development in a yet grander effort to create a highly balanced and intelligent community decision making machine that we expect to help keep the model afloat for many decades, perhaps centuries. 
-* PIVX offers near-immediate transaction verification, low transaction costs, and a high rate of new block generation.
+* PIVX offers near-immediate transaction verification using swift transactions.
+* Besides full nodes and staking nodes, PIVX uses a large number of "masternodes" for additional network support functions.
+* PIVX supports IPV6, a function not accomplished by its predecessors. This should be especially helpful in regions where few IPV4 addresses are available. 
 * PIVX is a strong and developed community or assembly of individuals with advanced ideals and goals.
+* PIVX includes a funding model for motivating those who participate in core development activities.
 
 
 ## Future PIVX
 
 In order to more completely describe a PIVX vision of the future, we need to shed brighter light on the nature of, issues with, and probable futures of crypto-currency.  
 
+### Scale-up
+The most fundamental problem facing the crypto-currency community today is that of scale-up. Bitcoin, as a platform, took highly substantial losses in public standing, as it struggled to raise its bandwidth amidst a collection of differing opinions. The use of proof of stake as opposed to proof of work already changes the nature of that landscape for PIVX, as unlike Bitcoin, there is no small set of dominant mining organizations attempting to leverage the system for its own benefit.
+
+Because there is a need for crypto-currencies to scale up by roughly three factors of 10, scale-up is a daunting challenge for systems that intend to use networked in-home or at-business computers. Electronics engineers appear to be reaching hard limits in processing power. Data storage for small systems also is approaching limits. There appears to be little motivation other than cryptocurrencies to develop super high speed network connections to normal homes and businesses. The current architecture of block chains simply requires far too much investment in computing resources for individuals to participate in a single block chain project that serves the entire world population.  A search across the current collection of crypto-currencies reveals that the community has taken a few different approaches towards solving this problem. Because of the extremely high bandwidth requirements in the long term, we will not discuss segwit, or block size increases as solutions, since they are only temporary stop-gaps. 
+
+1. The first, and most obvious solution to the bandwidth problem is for the community to break its self up into a large number of concurrently operating block chains so as to add parallelism to the transaction model. This has already been done, and clearly offers reasonably up to 2 of the three orders of magnitude (100x bandwidth increase)that the world will eventually need. The third order of magnitude may be available in hardware, bandwidth and algorithm improvements.  Unfortunately, this strategy requires in the end highly advanced interconnections between chains that are beginning to emerge, but are not fully developed. Theoretically, there is no meaningful limit to bandwidth under this style of solution, since the creation of hundreds of thousands of chains is not impossible. However, keeping meaningful public track of that many differing chains in terms of wallet software etc. is problematic and undesirable. Wide scale use of more than 100 leading chains is probably not desirable. 
+
+2. A second solution to the bandwidth problem is for local and private block chains to emerge that are used locally, privately, or nationally while a relatively small number of block chains is reserved for long-distance or backbone transactions. This model is an improvement over the first model in that at the level of individuals, the entire network may be much simpler to perceive and navigate. This kind of "small world network" is a common and natural pattern that we expect to see. However, at the time, we don't see it happening in any grand way because of the excessive development requirements for such large numbers of systems with limited scope. It is a model, the time for which has not yet arrived. This model will however, undoubtedly play a major role in the future. Using this model, tens of thousands of chains could in fact be successfully implemented and managed. 
+
+3. Some organizations like EOS for example, believe that the bandwidth solution lies in the strategy of giving up the idea of random public individuals taking part in the core network, and raising smaller numbers of super nodes which are able to handle extremely high transaction volumes at low cost. 
+
+4. Ardor is an example of a model that uses a potentially fractal strategy of side chains or child chains abiding by the same set of rules, and using a common model of interaction between chains. This model promises a solution to the bandwidth problem, potentially at the cost of individuality and innovation. 
+
+5. Lightning Network is a strategy which builds a second network of computers intended to minimize block chain use by contracting a string of off-chain transactions into single on-chain transactions.  While this may boost privacy, the extreme complexity, magnitude of attack surface, and likely trend towards centralization make lightning network into a form of degraded quality of service. 
+
+6. Many organizations are working on peer to peer exchange between block chains based on smart contracts and escrow accounts. It may also be possible to develop special inter-chain standards for this purpose. Such technologies are emerging both in the form of high tech exchange-wallets and other forms of p2p exchange such as bitshares and bitsquare.
+
+
+PIVX is currently estimated to handle between 30 and 60 transactions per second. That is substantially faster than the original bitcoin protocol and comparable to bitcoin cash with 8 megabyte blocks. Increases in block size are on the road map, which may substantially improve that maximum bandwidth.  PIVX will wield enough bandwidth to play a significant role in strategies 1 and 2. As a relatively early and high quality development, PIVX would likely play a backbone role in strategy 2 as it unfolds. The PIVX community does not generally agree with strategy 3, as this strategy begins to give up the crucial decentralization value that cryptocurrencies set out to achieve. Possibility of playing as a daughter chain for/with Ardor is in discussion, but it appears that Ardor may impose requirements on PIVX that are not acceptable. Use of Lightning Network type technology is not on the road map. Discussions with PIVX community members shows that strategies 1,2, and 6 are the first choices of the PIVX community for bandwidth management.  
+
+### Consensus
+
+
+
+### Special Technology
+
+
+
+
+
+
+### PIVX Social Role
 A transaction model is valueless, except as a foundation for social well being
 
 
