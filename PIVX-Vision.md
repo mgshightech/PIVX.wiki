@@ -30,7 +30,7 @@ Bitcoin was the original exchange model proposed for this purpose. Bitcoin was a
 
 
 ## PIVX
-As much as we honor the pioneering effort of Bitcoin, as the original cryptocurrency, we see that it can not fully realize the dreams of the community by itself. Nonetheless, bitcoin has succeeded in demonstrating that cryptocurrency which represents public values can be created and successfully operated. 
+As much as we honor the pioneering effort of Bitcoin, as the original cryptocurrency, we see that it can not fully realize the dreams of the community by itself. Nonetheless, bitcoin has succeeded in demonstrating that cryptocurrency which represents public values can be created and successfully operated, but is lacking in the following respects: 
 
 * Bitcoin is inherently bandwidth limited by an assortment of factors that can not be fully resolved. 
 * Bitcoin is not fully private. The data held in the block chain added to additional internet data can potentially be used to track down its users for whatever reasons. 
