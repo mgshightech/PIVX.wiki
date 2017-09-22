@@ -49,7 +49,7 @@ PIVX is a third generation of crypto-currency with substantial enhancements over
 
 * PIVX is a result of substantial additional technical effort, and is the first highly private crypto-currency using proof of stake rather than proof of work so as to raise the bar on decentralization and minimize unnecessary loss of wealth to power companies and hardware vendors.
 * Proof of stake also speeds the network by making blocks easier to produce verifiably. PIVX block timing is roughly 60 seconds as opposed to 10 minutes for Bitcoin and 150 seconds for DASH. Less expensive proof of stake also results in reduced transaction costs. 
-* PIVX offers coin mixing for privacy. This technology is however in development to be replaced with zero knowledge proofs for the same purpose. 
+* PIVX offers coin mixing and Tor support for privacy. This technology is however in development to be replaced with zero knowledge proofs for the same purpose. 
 * PIVX wields a consensus model adequate to make navigating the future successful and relatively frictionless. That consensus model is currently under further development in a yet grander effort to create a highly balanced and intelligent community decision making machine that we expect to help keep the model afloat for many decades, perhaps centuries. 
 * PIVX offers near-immediate transaction verification using swift transactions.
 * Besides full nodes and staking nodes, PIVX uses a large number of "masternodes" for additional network support functions.
@@ -88,6 +88,17 @@ PIVX is currently estimated to handle between 30 and 60 transactions per second.
 
 ### Special Technology
 
+#### Zerocoin Protocol
+
+#### I2P
+
+#### U2F
+
+#### Elastic Block Sizes
+
+#### Economy 
+
+#### International Presence
 
 
 
@@ -95,5 +106,11 @@ PIVX is currently estimated to handle between 30 and 60 transactions per second.
 
 ### PIVX Social Role
 A transaction model is valueless, except as a foundation for social well being
+
+#### Privacy
+
+#### Community
+
+#### 
 
 
