@@ -1,5 +1,7 @@
 # PIVX Vision
 
+A writhing mass of competing futures the universe is.  And with resonant tones, PIVX sings to it. We will catch resonance with a viable future of Mankind in greatness. We tug and pull gently that it break not, but that it rise from obscurity to become real. We build it and answer its questions and demands. 
+
 ## History
 
 Bitcoin, the original cryptocurrency,  received its  impetus from a long history of problematics with monopoly on currency, and contrary to the common name, are not necessarily classified as currencies. It is said that when there is a monopoly, people have to pay the monopoly price. In the case of currency, the monopoly price makes its self manifest in the form of many undesirable features of typical government or bank monopolized currencies. We will list some of these undesirable features. 
