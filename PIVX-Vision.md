@@ -12,6 +12,7 @@ Bitcoin, the original cryptocurrency,  received its  impetus from a long history
 * While some archetypes of the social spectrum may have convinced themselves that all of that negativity is a useful form of predator-eugenic "stamping down of the wretched", they seem not to have noticed the sorry end-state of the predator predicted by simple predator/prey logistics simulations. They seem perhaps fully unaware of the law of diminishing returns, or the inherent self-reference conundrum of a species that preys upon its self.  They seem not to know that every successful social game strategy, once utilized to its maximum, becomes just another failure of history, and they seem not to fear the airing of hidden facets of their character to the light by an age of information. PIVX declares these trashy old strategies "deprecated".  For the time has arisen for them to be replaced by genuine holistic, and full-mathematic complexity management intelligence. 
 * Fiat currencies are used to enable and justify colossal national debt,  with no substance to it other than the idea that a body politic just owes anti-money to whomever is running the accounting system. Bankers wield gigantic leverage based upon the credit worthiness of large numbers of individuals who front the means of credit, but not the leverage. Fiat derived from individual loans is credit, signed into existence by creditworthy individuals, who then must pay bankers for the right to use their own good credit.  
 
+Some archetypes of the social spectrum may have convinced themselves that the negativity of negative currencies is a useful way to predator-eugenically "stamp down wretched". They readily dump negativity onto the public in multiple formats such as negative currency, but refuse to accept negative feedback from the public as is apparent by voting systems that don't allow negative voting. Such people seem not to have noticed the strong trend of predator/prey relationships towards mutual destruction, most particularly of the predator.  Such people seem unable to recognize when they're taking too much, or the inherent self-reference conundrum of a species that preys upon its self.  The information age will continue to reveal the secrets of such people. Every successful social game strategy, once utilized to its maximum, becomes just another failure of history.  PIVX declares these trashy old strategies of social predation "deprecated".  For the time has arisen for them to be replaced by genuine holistic, and full-mathematic complexity management intelligence. The correct means of evolving the species is to create a wealth of niches for the highest qualities of men and women. 
 
 Admittedly, all systems are connected to overhead costs. Somewhere in the accounting, it's not so important just where, currency systems have to be remunerated for the efforts of the individuals operating them. The extent of overhead costs claimed by current fiat systems is, however, not justifiable. The primary means fiat leverages for the extreme extraction of wealth and energy from the public is monopoly. Fiat currencies being instruments owned and controlled by governments simply fail all too much at representing the values of the individuals that use them. Therefore, it has become appropriate for individuals to assemble in the creation of exchange systems which are optimized to represent their own values. Exchange systems by, of, and for the people.  
 
@@ -84,6 +85,10 @@ PIVX is currently estimated to handle between 30 and 60 transactions per second.
 
 ### Consensus
 
+PIVX is convinced that being able to reach consensus amongst the community is critical for the navigation of crypto-currency future. In order to accomplish this, PIVX adopted at birth a functional consensus model that allowed "masternodes" to vote on changes and additions to PIVX software. After some period of time, some members of the coding team became concerned that masternodes can not provide a complete representation of the will and best interest of the community. Therefore, a proposal was made to see if the masternode operators would be willing to share their voting power, and those people agreed. 
+
+In follow up response, the PIVX community is deep into the study of the nature of consensus models and into careful examination of how to best represent the PIVX community in consensus and care for the long term well being of the community and technology. 
+
 
 
 ### Special Technology
@@ -97,6 +102,9 @@ PIVX is currently estimated to handle between 30 and 60 transactions per second.
 #### Elastic Block Sizes
 
 #### Economy 
+
+#### Stability and Strategy
+Protecting assets from manipulation, attack, and price fluctuations is a challenge that all face. PIVX is assembling a team of mathematicians and systems theorists to accomplish this goal. PIVX wants to ensure its adherents that their assets will retain stable value deep into the future and knows that in a world of change and competition, this kind of value needs more than accident to materialize. 
 
 #### International Presence
 
