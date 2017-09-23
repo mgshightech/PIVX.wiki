@@ -1,6 +1,6 @@
 # PIVX Vision
 
-A writhing mass of competing futures the universe is.  And with resonant tones, PIVX sings to it. We will catch resonance with a viable future of Mankind in greatness. In time and tune, we tug and pull gently that it break not, but that it rise from obscurity to become real. We build it and answer its questions and demands. 
+A writhing mass of competing futures the universe is.  And with resonant tones, PIVX sings to it. We will catch resonance with a viable future of Mankind in greatness. In time and tune, we tug and pull gently that it break not, but that it rise from obscurity to become real. We build it and answer its questions and demands, bond it and bind it, love it and live it. 
 
 ## History
 
