@@ -1,13 +1,14 @@
 # PIVX Vision
 
 A writhing mass of competing futures the universe is. <br /> 
-Passionately, patiently, and with melodic, resonant tones, PIVX sings to it and games and dances with it. <br /> 
-Its secrets to uncover 
+Passionately, patiently, and with melodic, resonant tones, PIVX sings to it and games and dances with it, <br /> 
+Its secrets to uncover. 
  
 We will catch resonance with a viable future of Mankind in greatness. <br /> 
-We will see it, hidden in an ocean of myriad possibilities. 
+We will see it, hidden in an ocean of myriad possibilities <br /> 
+Which do be-seed earth the mother beneath.
  
-In time and tune, we tug and pull gently that it break not, but that it rise from obscurity to become real. <br /> 
+In time and tune, we plant, we tug and pull gently that it break not, but that it rise to reality. <br /> 
 We untangle it and unravel it. <br /> 
 We build it and answer its questions and demands, bond it and bind it, love it and live it. <br /> 
 
