@@ -103,8 +103,8 @@ In follow up response, the PIVX community is deep into the study of the nature o
 
 #### Economy 
 
-#### Stability and Strategy
-Protecting assets from manipulation, attack, and price fluctuations is a challenge that all face. PIVX is assembling a team of mathematicians and systems theorists to accomplish this goal. PIVX wants to ensure its adherents that their assets will retain stable value deep into the future and knows that in a world of change and competition, this kind of value needs more than accident to materialize. 
+#### Stability, Fairness and Strategy
+Protecting assets from manipulation, attack, and price fluctuations is a challenge that all face. Fair distribution of wealth will forever be a social challenge. PIVX is assembling a team of mathematicians and systems theorists to accomplish these kinds of goals efficiently. PIVX wants to ensure its adherents that their assets will retain stable value deep into the future.  PIVX wants fair remuneration for those who take part in the system. In a world of change and competition, this kind of value needs more than accident to materialize. 
 
 #### International Presence
 
