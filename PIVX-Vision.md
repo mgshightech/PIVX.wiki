@@ -12,6 +12,10 @@ In time and tune, we plant, we tug and pull gently that it break not, but that i
 We untangle it and unravel it. <br /> 
 We build it and answer its questions and demands, bond it and bind it, love it and live it. <br /> 
 
+
+__TOC__
+
+
 ## History
 
 Bitcoin, the original cryptocurrency,  received its  impetus from a long history of problematics with monopoly on currency, and contrary to the common name, are not necessarily classified as currencies. It is said that when there is a monopoly, people have to pay the monopoly price. In the case of currency, the monopoly price makes its self manifest in the form of many undesirable features of typical government or bank monopolized currencies. We will list some of these undesirable features. 
