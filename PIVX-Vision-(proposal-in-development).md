@@ -134,6 +134,9 @@ A transaction model is valueless, except as a foundation for social well being
 #### Privacy
 
 #### Community
+Because of the high priority of decentralization, PIVX does not see its self as the future currency that eats the whole cake. PIVX intends to serve specific needs in a network of multiple block chains serving differing purposes. Therefore, PIVX is on the lookout for friends and complimentary functionality in the world of diffuse trust. PIVX intends to interact and connect and to create apparently seamless and user friendly integration with the world of block chain at large.  
+
+PIVX is developing its strategies for highly effective, decentralized project development and management. 
 
 #### 
 
