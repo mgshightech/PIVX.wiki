@@ -103,7 +103,7 @@ PIVX is currently estimated to handle between 30 and 60 transactions per second.
 
 PIVX is convinced that being able to reach consensus amongst the community is critical for the navigation of crypto-currency future. In order to accomplish this, PIVX adopted at birth a functional consensus model that allowed "masternodes" to vote on changes and additions to PIVX software. After some period of time, some members of the coding team became concerned that masternodes can not provide a complete representation of the will and best interest of the community. Therefore, a proposal was made to see if the masternode operators would be willing to share their voting power, and those people agreed. 
 
-In follow up response, the PIVX community is deep into the study of the nature of consensus models and into careful examination of how to best represent the PIVX community in consensus and care for the long term well being of the community and technology. 
+In follow up response, the PIVX community is deep into the study of the nature of consensus models and into careful examination of how to best represent the PIVX community in consensus and care for the long term well being of the community and technology. For example, PIVX engineers are exploring consensus models that could move roughly half of public (government) spending into a modified version of a free market. This paradigm is currently named "ADCF" or Auto-distribution Crowd Funding. 
 
 
 
