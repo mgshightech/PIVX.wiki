@@ -209,7 +209,7 @@ This kind of modification of the currency system may foster a desire in the publ
 investigate the nature of and meaning of trust between individuals.
 The Change Address:
 The use of apparently random new change addresses adds a certain small amount of obfuscation to
-cryptocurrency systems. However, it poses a problem for autotax, since it becomes a challenge to
+cryptocurrency systems. However, it poses a problem for autodistribution, since it becomes a challenge to
 distinguish whether the send currency or the change or both should be taxed. A flag used to distinguish
 between send address and change address would not work, as that flag could be falsified. A signature
 on the change address would also not work, since a user could make a back door request to the
