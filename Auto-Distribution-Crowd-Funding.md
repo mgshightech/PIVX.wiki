@@ -8,9 +8,11 @@ Introduction and Abstract:
 Systems-theoretical translation: “Our concept of money does not properly
 match the needs of our society. The discontinuity is a cause of social
 turbulence and failure.”<br />
+
 First hermetic Principle: “THE ALL IS MIND; The Universe is Mental.” <br />
 Second Hermetic Principle: “As above, so below; as below, so above” <br />
 Systems-theoretical translation: The universe is a fractal mind. <br />
+
 Many systems theorists are already aware that simple, straight forward money transactions are not
 necessarily the social optimum. As it goes, our current social systems have officially recognized taxing
 transactions as an improvement upon that standard. Crypto-currencies to a certain degree threaten to
