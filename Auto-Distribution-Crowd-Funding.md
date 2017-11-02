@@ -387,6 +387,3 @@ directly impact the perceived need to manage human nature its self.
 
 Prerequisites:
 Cryptographic voting and parameter feedback system
-Suggested Public Announcement Date:
-Sept. 23, 2017 when Jupiter leaves the womb of Virgo .. So, if any community likes this:
-we have work to do.
