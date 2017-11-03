@@ -1,6 +1,7 @@
 # Major Concerns for PIVX management
 
 * Acquire additional connections
+* achieve consensus regarding a consensus model proposal
 * Build a full set of core documents
 * Build a full set of training documents
 * Set up a system of code testing protocols
