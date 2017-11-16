@@ -121,24 +121,30 @@ in regions where few IPV4 addresses are available.
 * PIVX is a strong and developed community or assembly of individuals with advanced ideals and goals.
 * PIVX includes a funding model for motivating those who participate in core development activities.
 
-### 3.1 Community Flow
-Ultimately, PIVX lives through its purpose of enriching the lives of its community. PIVX is only valuable
-when it has work to do, and like energy, to do work, it must be spread around, increasing the entropy of
-the whole system. Therefore, because the vitality of PIVX as a whole is reliant on how it can be used and
-given, rather than letting it pile up in the coffers of the wealthy, PIVX has built a highly serviceable tipbot.
-Service and charity are both indispensable components of the success and health of PIVX.
-PIVX manages to give so much back to its community because instead of paying out to miners, it
-distributes 90% of its block reward to its stakers and masternodes, and the other ten percent of it goes
-to funding development, public relations, and other functions integral to community development. PIVX
+### 3.1 Community
+
+PIVX had early beginnings with alternative social intelligence architecture using swarm strategies.  
+https://pivx.org/wp-content/uploads/2017/02/Swarmwise-2013-by-Rick-Falkvinge-v1.1-2013Sep01.pdf  <br />
+https://www.youtube.com/watch?time_continue=5&v=zdiFV-AFbBA  <br />
+
+Swarm intelligence is just one form of decentralized social intelligence architecture. PIVX has acquired, and continues to acquire and develop systems-theoretical expertise in order maximize the use of decentralized social intelligence architecture both internal and external to the PIVX community. This intelligence architecture will include strategic connections to other currencies and tools in the cryptocurrency community and will continue to grow from there. 
+
+Ultimately, PIVX lives through its purpose of enriching the lives of its community. PIVX is primarily valuable
+when it has work to do, and like energy, to do work, it must be spread around, increasing the entropy (dispersal) of
+the whole system. 
+
+To help accomplish this task, PIVX has assembled a large and talented marketing team.  PIVX has also built a highly serviceable tipbot. Service and charity are both indispensable components of the success and health of PIVX.
+PIVX manages to give much back to its community because instead of paying out to miners, it
+distributes 90% of its block reward to its stakers and masternodes, and the other ten (soon possibly more) percent of it goes to funding development, public relations, and other functions integral to community development. PIVX
 is currently sponsoring athletes and sports teams, in order to manifest the passion and ethos of PIVX.
 
 
-Its developers are taking this even further, by working on a gamied rewards system, which will naturally
+Its developers are taking this even further, by working on a gamified rewards system, which will naturally
 leverage the community into supporting other web and social spheres. This will be called PIVXfan.
 For most cryptocurrencies, such as bitcoin, block rewards only pay for their miners, who use it to
-accumulate the hardware and fossil fuels typically needed for their artically dicult proof-of-work. The
+accumulate the hardware and fossil fuels typically needed for their artificially difficult proof-of-work. The
 USD, in comparison, gets minted as debt, in the form of trillions of dollars owed to the Federal reserve, and
-mostly ends up in the wallets of the already absuredly wealthy American elite, or to perpetuate its value by
+mostly ends up in the wallets of the already absurdly wealthy American elite, or to perpetuate its value by
 funding the incredibly expensive forms of military violence around the globe, which is necessary to keep the
 USD 'International Reserve Currency', as discussed in the history section.
 
@@ -146,6 +152,7 @@ USD 'International Reserve Currency', as discussed in the history section.
 PIVX is still new and developing. Its community of developers have many goals and ambitions for future
 development for which they are hard at work. These soon to be implemented tactics, features, and innovations
 are currently being designed to improve the quality of PIVX as, described below.
+
 ### 4.1 Scale-Up
 Like Bitcoin, PIVX will be faced with new challenges as the size of its community grows. However, the com-
 munity believes that with proper prudence and planning, PIVX can face this challenges without incuring sim-
@@ -154,28 +161,30 @@ fees, and a collection of differing opinions about how its scalability crisis sh
 PIVX is already off to a good start, due to the superior scalability of proof of stake. However, because
 the PIVX community is planning to scale up a factor of rouphly 30 times, daunting challenges still remain
 for the networked in-home or at-business systems. It would be naive to expect nanofabrication and internet
-bandwidth to continuely scale as it has in the past, and the current blockchain architecture simply requires
+bandwidth to continually scale as it has in the past, and the current blockchain architecture simply requires
 far too much investment for individuals to support a single block chain project that serves the entire world
 population. There are many approaches being taken to improve scalability, but because of the extremely
 high bandwidth requirements in the long term, we will not discuss segwit, or block size increases as solutions,
 since they are only temporary stop-gaps.
+
 1. The first, most obvious, and current solution is for the community to continue to break its self into
 a large number of concurrently operating block chains. To be at its full potential, this will require a
 much greater degree of interconnectedness between blockchains. High tech exchange-wallets and other
 forms of p2p exchange, such as bitshares and bitsquare, are working on more advanced peer to peer
 exchanges, between block chains, based on smart contracts and escrow accounts. There may potential
 in the development of special inter-chain standards for this purpose.
-2. 'Ardor' improves scalability with a recursize strategy of sub-chains, which inherit a common inter-
+2. 'Ardor' improves scalability with a recursive strategy of sub-chains, which inherit a common inter-
 face specifying interaction protocol between chains, at the potential at the cost of individuality and
 innovation.
 3. An additional order of magnitude may be available in the future development of hardware and band-
 width.
-4. Some organizations, such as EOS, sacrifice the privelege of anonymous individuals taking part in the
-core network in order to use a smaller numbers of high effciency super nodes.
+4. Some organizations, such as EOS, sacrifice the privilege of anonymous individuals taking part in the
+core network in order to use a smaller numbers of high efficiency super nodes.
 5. The Lightning Network is a second network of computers intended to minimize block chain use by col-
 lecting strings of multiple off-chain transactions into single on-chain transactions. While this may boost
 privacy, the extreme complexity, magnitude of attack surface, and likely trend towards centralization
-make lightning network into a form of degraded quality of service.
+make lightning network into a form of degraded quality of service. <br />
+
 PIVX is currently estimated to handle between 30 and 60 transactions per second. That is substantially
 faster than the original bitcoin protocol and comparable to bitcoin cash with 8 megabyte blocks. Increases
 in block size are on the road map, which may substantially improve that maximum bandwidth. PIVX will
@@ -193,33 +202,37 @@ PIVX has been developing its own optimized consensus model since birth. After so
 members of the coding team became concerned that masternodes can not provide a complete representation
 of the will and best interest of the community. During analysis, the minds of PIVX have noticed a few key
 facts concerning governance:
-* PIVX believes in true democracy, and that every member of its network should get to vote according
+* PIVX believes in fair decision making leverage, and that every member of its network should get to vote according
 to the role and value their public keys have in the blockchain.
-* The most typical vote counting algorithm, 'rst pass to post', is inevitably results in an unhealthy
-two party system, and inscincere voting. Therefore, PIVX will use a more sophisticated algorithm to
+* The most typical vote counting algorithm, 'first pass to post', inevitably results in an unhealthy
+two party system, and insincere voting. Therefore, PIVX will use a more sophisticated algorithm to
 prevent these issue, such as 'ranked iterated voting with a null option'.
 * Network dominance by a few aristocratic elite on the PIVX blockchain is unhealthy, and the PIVX
-consensus model will be designed to prevent this.
+consensus model will be designed to dampen such dynamics.
 
 ### 4.3 Automated Telling Machines
 ATM access is perhaps one of the primary motivations many people have for joining a bank or credit-union.
 It's probably going to be a while before cryptocurrencies even have a chance at becoming standard utility
 for commerce, so the next best thing will be to provide the public ATM's at which they can immediately
 exchange PIVX with their standard local currencies.
+
 ### 4.4 Encrypted PIVX-Core-wallet chat
-Real convience is when we can have an encrypted chat with the owner of a PIVX public key through its core
+Real convenience is when we can have an encrypted chat with the owner of a PIVX public key through its core
 wallet software, before or after transferring funds. This is why some of the PIVX developers may soon be
 using their talents to create the Encrypted PIVX-core chat system.
+
 ### 4.5 International Presence
 PIVX has not overlooked the fact that because they function over the internet, one of the greatest advantages
 of cryptocurrencies is their inherent internationality. PIVX is traded on every continent, and the community
-does dilligence to ensure that PIVX is compatible and promoted, and welcoming to as much of our planets
+does diligence to ensure that PIVX is compatible and promoted, and welcoming to as much of our planets
 diverse culture and language as possible.
+
 ### 4.6 Point of Sale Terminal
 A tool for the cashiers and sales clerks, to sit along side their register and visa-swipe, so as to take payment
-in PIVX. Truly PIVX will be hip when it buys coee.
+in PIVX. Truly PIVX will be hip when it buys coffee.
+
 ### 4.7 Elastic Block Sizes
-Larger blocks in a blockchain are more ecient, but will usually take longer to build. PIVX intends to solve
+Larger blocks in a blockchain are more efficient, but will usually take longer to build. PIVX intends to solve
 this problem by incorporating multiple block sizes into the same chain.
 
 ## 5 Privacy and Security
