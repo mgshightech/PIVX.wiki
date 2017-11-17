@@ -129,6 +129,8 @@ https://www.youtube.com/watch?time_continue=5&v=zdiFV-AFbBA  <br />
 
 Swarm intelligence is just one form of decentralized social intelligence architecture. PIVX has acquired, and continues to acquire and develop systems-theoretical expertise in order maximize the use of decentralized social intelligence architecture both internal and external to the PIVX community. This intelligence architecture will include strategic connections to other currencies and tools in the cryptocurrency community and will continue to grow from there. 
 
+PIVX engineers and systems theorists are also discussing the value of cryptocurrency standards and strategic unions with other cryptocurrencies. 
+
 Ultimately, PIVX lives through its purpose of enriching the lives of its community. PIVX is primarily valuable
 when it has work to do, and like energy, to do work, it must be spread around, increasing the entropy (dispersal) of
 the whole system. 
