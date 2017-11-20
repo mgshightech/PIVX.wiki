@@ -13,7 +13,7 @@ We untangle it and unravel it. <br />
 We build it and answer its questions and demands, bond it and bind it, love it and live it.
 
 ## 2 History
-[link to history doc](./History) (https://github.com/mgshightech/PIVX/wiki/History) (./History)
+[link to history doc](./History) 
 
 ## 3 PIVX
 As much as we honor the pioneering effort of Bitcoin, as the original cryptocurrency, we see that it can not
