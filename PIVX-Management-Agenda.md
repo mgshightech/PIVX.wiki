@@ -8,5 +8,6 @@
 * Build a high class web site. 
 * Design pre-proposal system
 * Design Proposal funding filter and funding management system
+* Teams and allies
 
 
