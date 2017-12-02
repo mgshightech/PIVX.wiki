@@ -3,7 +3,7 @@ Currency Built-in Massive Private Funding of Collective Endeavors
 Document Version 0.1 : Call for additional mental resources
 feel free to upgrade
 
-Introduction and Abstract:
+# Introduction and Abstract:
 1 Timothy 6:10 “for the love of money is the root of all evil”
 Systems-theoretical translation: “Our concept of money does not properly
 match the needs of our society. The discontinuity is a cause of social
@@ -145,7 +145,7 @@ AI is a decades old study of how to generate intelligence using systems of math 
 much study in that realm, we can come up with more enabling strategies than simple, straight forward
 currency transactions.
 
-How to implement the distribution:
+# How to implement the distribution:
 A simple calculation that shaves a percentage off of spent transaction outputs would not be difficult.
 Simply assume that any transaction beyond an adoption date that doesn’t do so is not valid and can’t
 be mined. Then, past the adoption date, an owner of an address used in a transaction input is assumed
@@ -159,7 +159,7 @@ an account name encrypted by password. Allow an account holder to deliver the pa
 funding organization in order to verify sending of funds. Allow all accounts at crowd funding org. to
 be anonymous.
 
-How to determine the distribution rate:
+# How to determine the distribution rate:
 Let the cryptocurrency be partially defined by a set of globally voted tuning parameters. Let all relevant
 information be included in spend-votes, or whatever voting system the community chooses. Let one of
 the tuning parameters be the distribution rate.
@@ -168,7 +168,7 @@ Start it at 0. Allow the currency spenders to vote it up or down. Limit the rate
 power. When vote-ups = vote-downs, it stops moving. A maximum distribution rate hard coded may also be
 meaningful.
 
-How to manage global variables:
+# How to manage global variables:
 Simply create a list of them to go with all related pieces of software. Define a mathematics for
 adjusting them according to an on-chain voting system. Votes do not need to be anonymous, so voting
 data can be appended to transactions without encryption. The weight that a vote carries however may
@@ -179,7 +179,7 @@ full node downloads and constructs a model of data, it may tabulate the voting h
 predefined set of rules to build and double check a history of global variable values against history lists
 from other nodes.
 
-How to manage the crowd funding org:
+# How to manage the crowd funding org:
 Primarily by means of competition and requirements of transparency.
 A crowd funding org. should take full responsibility for quality of the crowd funding process. Let the
 crowd funding org. earn its keep by retaining some of the funds and demonstrating clearly that it has
@@ -191,7 +191,7 @@ sign contracts with crowd funding orgs to subject themselves to a set of rules a
 crowd funding org takes over some extra function here to help ensure that the collective funds are
 properly spent.
 
-What if people don’t spend their distribution?:
+# What if people don’t spend their distribution?:
 Let it sit where it is to be spent for one year. If not spent in one year, drop a percentage of it per year
 into a collective account. Let the collective account also fund only crowd funding accounts. However,
 since the original user did not spend the funds, allow a different user to spend the collective crowd-fund
@@ -206,7 +206,7 @@ of the total currency supply, then the collective support ratio is 10:1 giving t
 spending power. Probably let these parameters be voteable paramaters so that behavior can be kept
 reasonable.
 
-Should all transactions be subject to distribution cuts?
+# Should all transactions be subject to distribution cuts?
 Ideally, probably not. Perhaps people should be able to exchange currency or send it to themselves, or
 possibly even family members without being subject to distribution cuts. Accomplishing this would once again require
 something like a voted-in list of exchange addresses, or a special address format for exchanges. Or
@@ -236,7 +236,7 @@ the minor key over time to compensate for the rising magnitude of available proc
 This kind of modification of the currency system may foster a desire in the public to more intensely
 investigate the nature of and meaning of trust between individuals.
 
-The Change Address:
+# The Change Address:
 The use of apparently random new change addresses adds a certain small amount of obfuscation to
 cryptocurrency systems. However, it poses a problem for autodistribution, since it becomes a challenge to
 distinguish whether the send currency or the change or both should be distribution cut. A flag used to distinguish
@@ -256,7 +256,7 @@ No, it already relies on a pre-existing voting system. People may add whatever g
 their systems that they like. Furthermore, centralized governments do more than simply fund projects.
 Therefore, this system can not as is fully replace any government.
 
-Regionalizing:
+# Regionalizing:
 
 People in different locations might desire different distribution rates or possibly different sets of rules regarding
 how a private distribution for collective projects would be used.
@@ -306,7 +306,7 @@ obvious, therefore, the existence of the distribution strategies, including pote
 Extending the realm of use to collective efforts beyond the building of the currency its self could be
 expected to lead to more difficult security structures and more questionable interest from the public.
 
-Lightning Bolt Funding:
+# Lightning Bolt Funding:
 Historically, all I have seen in the way of crowd funding is systems where one either commits funds
 permanently, or commits them conditionally if a total funding threshold is reached. There is an option
 that is a lot more fun and smooth for people to use and more intelligent. Use two tiers of funding .. first
@@ -385,5 +385,5 @@ important for the morale of the species, and should be sought after in the dynam
 infrastructure proposals. The inherent effects of social architecture on the gene pool can be expected to
 directly impact the perceived need to manage human nature its self.
 
-Prerequisites:
+# Prerequisites:
 Cryptographic voting and parameter feedback system
