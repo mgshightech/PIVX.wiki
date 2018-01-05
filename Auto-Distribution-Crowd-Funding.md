@@ -82,7 +82,7 @@ even shut down crypto-currencies based on the argument that they exacerbate the 
 commons. It is not my intention to fully draw out the details of the concept, as in my opinion, the fine
 details would be up to a community wishing to adopt the strategy. Nevertheless, may I remind the
 reader with other words, that the successful use of private funding for collective endeavors basically
-undermines the most fundamental assumption upon which governments are built. 
+questions some (but not all) fundamental assumption upon which governments are built. 
 
 Theoretically, for
 their own best interest, people have to be forced to act a little more like the bees and ants. It may
@@ -254,7 +254,7 @@ address is merely a useful idea for some purposes.
 Would this kind of system be a complete currency governance system?
 No, it already relies on a pre-existing voting system. People may add whatever governance features to
 their systems that they like. Furthermore, centralized governments do more than simply fund projects.
-Therefore, this system can not as is fully replace any government.
+Therefore, this system can not as is simply replace any government.
 
 # Regionalizing:
 
@@ -341,7 +341,7 @@ Theoretical Circumstantial Advantages
 
 1: Crowd fund collective projects in a manner that allows people to vote with their own distribution sums.
 
-2: Potentially draw functions currently payed for by governments into the private economy therefore
+2: Potentially draw functions currently payed for by non profits or possibly governments into the private economy therefore
 disallowing public vampirism while simultaneously increasing the democratic nature of the system,
 raising its intelligence, and decreasing the gain factor of government power, hence damping out
 economic voting feedback parasitism and allowing people to chose their own personal representatives
