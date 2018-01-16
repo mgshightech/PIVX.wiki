@@ -1,5 +1,6 @@
 The Private Auto-distribution/Crowd Funding Option for Crypto-currencies:
-Currency Built-in Massive Private Funding of Collective Endeavors
+Currency Built-in Massive Private Funding of Collective Endeavors  
+(note: not adequate to replace governments)
 Document Version 0.1 : Call for additional mental resources
 feel free to upgrade
 
