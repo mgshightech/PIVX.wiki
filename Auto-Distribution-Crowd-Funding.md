@@ -1,6 +1,6 @@
 The Private Auto-distribution/Crowd Funding Option for Crypto-currencies:
 Currency Built-in Massive Private Funding of Collective Endeavors  
-(note: not adequate to replace governments) <br />
+(note: not to be understood as adequate to replace governments) <br />
 (Also note: this system has already essentially been implemented by other groups.) and does not 
 require further development .. therefore, it remains a version 0.1 document that is discussion only
 without specific intent <br />
@@ -49,9 +49,8 @@ threat to the public good, since they offer no guarantee that such use of force 
 benefit or remain in reasonable bounds. Even voting systems have thus far proven inadequate to
 contain government zeal, as the nature of the voting systems themselves represents a large set of
 degrees of freedom which the general public does not understand the nature of, which may be
-manipulated to the publics damage without their knowledge. While this paper is not intended to delve
-into the details of voting system manipulation, suffice it to say that such manipulations convert a so called
-voting system into a brainwashing and public buy-in generator.
+manipulated to the publics damage without their knowledge. This paper is not intended to delve
+into the details of voting system manipulation.
 Organizations of people in stead bound by voluntary agreements made amongst themselves are in my
 mind, generally considered private.
 
