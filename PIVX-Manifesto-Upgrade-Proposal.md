@@ -3,7 +3,7 @@ PIVX Manifesto Upgrade Proposal
 
     Manifesto
 
-PIVX is not primarily a piece of computer code, but an assembly of men (gender neutral meanings only in this document) that hold to a set of fundamental values. Code and crypto-currency/digital assets, as created, are merely primary instruments for upholding those values, but not necessarily the only such instruments. Therefore, PIVX serves the function of both promoting and protecting these fundamental values, as well as the men and women who sustain them.
+PIVX is not primarily a piece of computer code, but an assembly of men (gender neutral meanings only in this document) that hold to a set of fundamental values. Code and crypto-currency/digital assets, as created, are merely primary instruments for upholding those values, but not necessarily the only such instruments. Therefore, PIVX serves the function of both promoting and protecting these fundamental values, as well as the men who sustain them.
 
 Any code serving a primary function in the PIVX community is to adhere to open systems values and licensing. Any code serving an ancillary function in the PIVX community is exempt from this requirement. 
 
