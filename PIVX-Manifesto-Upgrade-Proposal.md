@@ -8,7 +8,7 @@ PIVX is not primarily a piece of computer code, but an assembly of men and women
 Any code serving a primary function in the PIVX community is to adhere to open systems values and licensing. Any code serving an ancillary function in the PIVX community is exempt from this requirement. 
 
 * Currency/Economy by, of, and for the people is a crucial component of social health.
-* Privacy is non-negotiable, and a basic human right.
+* Privacy is non-negotiable, and a basic right of man.
 * Privacy ALLOWS the freedom to share what you wish with EVERYONE, but also the freedom to RESTRICT who sees your information.
 * The right to assemble is non-negotiable and a basic right of man, and implies the right to assemble into decentralized structures. Therefore, the concept of a DAO, or Decentralized Autonomous Organization, is implied valid by the right to assemble. PIVX is dedicated to the development of optimal DAO architecture, so that the fundamental concept can be made to work in the real world. 
 * Freedom is fundamental to man's long term successful existence.
