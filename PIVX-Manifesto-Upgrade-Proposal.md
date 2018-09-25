@@ -17,8 +17,8 @@ Any code serving a primary function in the PIVX community is to adhere to open s
 * We believe each Man should have the choice to employ both decentralized consensus and funding models to further objectives and fund development.
 * Because of the inherent difficulty involved in representing reality with symbols such as cryptocurrency, it will be one of the primary endeavors of the PIVX team(s) to stabilize and substantiate the leverages of the system in such a way that real value is genuinely represented and managed in a well balanced fashion. 
 * Careful use of modularity principles, multiple disciplines, correct models of economics, value and politics, multiple synergistic teams, and strategic structure that respects circumstance are crucial to the success of the cryptocurrency community. 
-* The PIVX community is of the attitude that the investments of Men need be protected. Therefore, a system upgrade is preferable to the creation of new systems. This is henceforth the primary purpose of the consensus models that are built into the system. PIVX is committed to the retention of investment values through whatever means are appropriate and available. 
-* As a public, non-government endeavor, PIVX strives to create an atmosphere of friendliness, healthy sociality and public welcome.
+* The investments of Men need be protected. Therefore, a system upgrade is preferable to the creation of new systems. This is henceforth the primary purpose of the consensus models built into the system. PIVX is committed to the retention of investment values through whatever means are appropriate and available. 
+* PIVX strives to create an atmosphere of friendliness, healthy sociality and public welcome.
 * While the PIVX community is primarily concerned with transactions and economy, the community is desirous to stand ready for interaction with other organizations and strategies, in order to advance social outlook. 
 
 
