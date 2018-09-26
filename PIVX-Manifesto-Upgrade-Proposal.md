@@ -17,7 +17,7 @@ Any code serving a primary function in the PIVX community is to adhere to open s
 * Careful use of modularity principles, multiple disciplines, correct models of economics, value and politics, multiple synergistic teams, and strategic structure that respects circumstance are crucial to the success of the cryptocurrency community. 
 * The investments of Men need be protected. Therefore, a system upgrade is preferable to the creation of new systems. This is henceforth the primary purpose of the consensus models built into the system. PIVX is committed to the retention of investment values through whatever means are appropriate and available. 
 * PIVX strives to create an atmosphere of friendliness, healthy sociality and public welcome.
-* The PIVX community is desirous for interaction with other organizations and strategies, in order to advance social outlook. 
+* The PIVX community seeks interaction with other organizations and strategies, in order to advance social outlook. 
 
 
 Join us when you like, why you like, and for as long as you like!
