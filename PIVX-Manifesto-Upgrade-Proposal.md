@@ -20,7 +20,7 @@ Any code serving a primary function in the PIVX community is to adhere to open s
 * While the PIVX community is primarily concerned with transactions and economy, the community is desirous to stand ready for interaction with other organizations and strategies, in order to advance social outlook. 
 
 
-Join us when you like, why you like, and for AS long as you like!
+Join us when you like, why you like, and for as long as you like!
 Lets explore all the options together! You are important to US!
 It’s time we harnessed your full potential!
 
