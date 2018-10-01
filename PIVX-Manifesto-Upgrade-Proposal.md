@@ -3,15 +3,15 @@ PIVX Manifesto Upgrade Proposal
 
     Manifesto
 
-PIVX is not primarily a piece of computer code, but an assembly of men/women that hold to a set of fundamental values. Code and crypto-currency/digital assets, as created, are merely primary instruments for upholding those values, but not necessarily the only such instruments. Therefore, PIVX serves the function of both promoting and protecting these fundamental values, as well as the men/women who sustain them.
+PIVX is not primarily a piece of computer code, but an assembly of men/women that hold to a set of fundamental values. Code and cryptocurrency/digital assets, as created, are merely primary instruments for upholding those values, but not necessarily the only such instruments. Therefore, PIVX serves the function of both promoting and protecting these fundamental values, as well as the men/women who sustain them.
 
 Any code serving a primary function in the PIVX community is to adhere to open systems values and licensing. Any code serving an ancillary function in the PIVX community is exempt from this requirement. 
 
 * Currency/Economy in the spirit of "by, of and for the people" is a crucial component of social health.
 * Privacy is non-negotiable, and a basic right of man kind.
-* The right to assemble is non-negotiable and a basic right of man kind, and implies the right to assemble into decentralized structures such as a DAO. PIVX is dedicated to the development of optimal DAO architecture and consensus models, so that the fundamental concept can be made to work in the real world. 
-* Freedom is fundamental to man kind's long term successful existence.
+* The right to assemble is non-negotiable and a basic right of man kind, and implies the right to assemble into decentralized structures such as a DAO. PIVX is dedicated to the development of optimal DAO architecture and consensus models, so that the fundamental concept can be made to promote balance and decentralization in the real world. 
 * Decentralization as a primary value must be achieved as far as reasonable by design, not simply by intent. 
+* Freedom is fundamental to man kinds long term successful existence.
 * PIVX is dedicated to an advanced systems-theoretical alliance-oriented approach towards optimizing our transaction and management models for interoperability, and social perfection. 
 * Because of the inherent difficulty involved in representing reality with symbols such as cryptocurrency, it will be one of the primary endeavors of the PIVX team(s) to stabilize and substantiate the leverages of the system in such a way that real value is genuinely represented and managed in a well balanced fashion. 
 * Careful use of modularity principles, multiple disciplines, correct models of economics, value and politics, multiple synergistic teams, and strategic structure that respects circumstance are crucial to the success of the cryptocurrency community. 
