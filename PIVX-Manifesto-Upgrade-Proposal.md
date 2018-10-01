@@ -11,7 +11,7 @@ Any code serving a primary function in the PIVX community is to adhere to open s
 * Privacy is non-negotiable, and a basic right of man kind.
 * The right to assemble is non-negotiable and a basic right of man kind, and implies the right to assemble into decentralized structures such as a DAO. PIVX is dedicated to the development of optimal DAO architecture and consensus models, so that the fundamental concept can be made to work in the real world. 
 * Freedom is fundamental to man kind's long term successful existence.
-* Decentralization as a primary value must be achieved by design, not simply by intent. While some minimal sacrifices to that value may become necessary, they will be resisted if reasonably possible. 
+* Decentralization as a primary value must be achieved as far as reasonable by design, not simply by intent. 
 * PIVX is dedicated to an advanced systems-theoretical alliance-oriented approach towards optimizing our transaction and management models for interoperability, and social perfection. 
 * Because of the inherent difficulty involved in representing reality with symbols such as cryptocurrency, it will be one of the primary endeavors of the PIVX team(s) to stabilize and substantiate the leverages of the system in such a way that real value is genuinely represented and managed in a well balanced fashion. 
 * Careful use of modularity principles, multiple disciplines, correct models of economics, value and politics, multiple synergistic teams, and strategic structure that respects circumstance are crucial to the success of the cryptocurrency community. 
