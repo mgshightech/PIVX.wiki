@@ -7,16 +7,16 @@ PIVX is not primarily a piece of computer code, but an assembly of men/women tha
 
 Any code serving a primary function in the PIVX community is to adhere to open systems values and licensing. Any code serving an ancillary function in the PIVX community is exempt from this requirement. 
 
-* Currency/Economy in the spirit of "by, of and for the people" is a crucial component of social health.
+* Currency/Economy in the spirit of "by, of, and for the people" is a crucial component of social health.
 * Privacy is non-negotiable, and a basic right of mankind.
 * The right to assemble is non-negotiable and a basic right of mankind, and implies the right to assemble into decentralized structures such as a DAO. PIVX is dedicated to the development of optimal DAO architecture and consensus models, so that the fundamental concept can be made to promote balance and decentralization in the real world. 
 * Decentralization as a primary value must be achieved as far as reasonable by design, not simply by intent. 
-* Freedom is fundamental to mankinds long term successful existence.
+* Freedom is fundamental to mankind's long-term successful existence.
 * PIVX is dedicated to an advanced systems-theoretical alliance-oriented approach towards optimizing our transaction and management models for interoperability, and social perfection. 
 * Because of the inherent difficulty involved in representing reality with symbols such as cryptocurrency, it will be one of the primary endeavors of the PIVX team(s) to stabilize and substantiate the leverages of the system in such a way that real value is genuinely represented and managed in a well balanced fashion. 
 * Careful use of modularity principles, multiple disciplines, correct models of economics, value and politics, multiple synergistic teams, and strategic structure that respects circumstance are crucial to the success of the cryptocurrency community. 
 * Investments need be protected. Therefore, a system upgrade is preferable to the creation of new systems. This is henceforth the primary purpose of the consensus models built into the system. PIVX is committed to the retention of investment values through whatever means are appropriate and available. 
-* PIVX strives to create an atmosphere of friendliness, healthy sociality and public welcome.
+* PIVX strives to create an atmosphere of friendliness, healthy sociality, and public welcome.
 * The PIVX community seeks interaction with other organizations and strategies, in order to advance social outlook. 
 
 
