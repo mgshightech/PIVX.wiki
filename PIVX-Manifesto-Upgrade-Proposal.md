@@ -13,7 +13,7 @@ Any code serving a primary function in the PIVX community is to adhere to open s
 * Decentralization as a primary value must be achieved as far as reasonable by design, not simply by intent. 
 * Freedom is fundamental to mankind's long-term successful existence.
 * PIVX is dedicated to an advanced systems-theoretical, alliance-oriented approach towards optimizing our transaction and management models for interoperability, and social perfection. 
-* The PIVX community is aware that only trust can convert numbers into money. Therefore, PIVX is dedicated to fair and balanced incentivization, and protection of market dynamics. 
+* The PIVX community is aware that only trust can convert numbers into money. Therefore, PIVX is dedicated to fair and balanced incentivization/voting leverage, and protection of market dynamics. 
 * Careful use of modularity principles, multiple disciplines, correct models of economics, value and politics, multiple synergistic teams, and strategic structure that respects circumstance are crucial to the success of the cryptocurrency community. 
 * Investments need be protected, therefore, a system upgrade is preferable to the creation of new systems. This is henceforth the primary purpose of the consensus models built into the system. PIVX is committed to the retention of investment values through whatever means are appropriate and available. 
 * PIVX strives to create an atmosphere of friendliness, healthy sociality, and public welcome.
